@@ -1,0 +1,225 @@
+{
+  "info": {
+    "name": "CinePlus Events & Payment Gateway API",
+    "_postman_id": "c8f2b1d0-1234-4567-89ab-cdef01234567",
+    "description": "Complete Postman collection for CinePlus Events, H2 Database persistence, and Payment Gateway integration.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:8080",
+      "type": "string"
+    },
+    {
+      "key": "paymentId",
+      "value": "1",
+      "type": "string"
+    },
+    {
+      "key": "razorpayOrderId",
+      "value": "order_demo_123",
+      "type": "string"
+    },
+    {
+      "key": "bookingReference",
+      "value": "ZW-EVT-DEMO123",
+      "type": "string"
+    }
+  ],
+  "item": [
+    {
+      "name": "1. Catalog - Get All Events",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/api/events",
+          "host": ["{{baseUrl}}"],
+          "path": ["api", "events"]
+        },
+        "description": "Fetches all 13 active events seeded in the H2 database."
+      }
+    },
+    {
+      "name": "2. Catalog - Filter Events by Category & City",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/api/events?category=music-shows&city=Hyderabad",
+          "host": ["{{baseUrl}}"],
+          "path": ["api", "events"],
+          "query": [
+            { "key": "category", "value": "music-shows" },
+            { "key": "city", "value": "Hyderabad" }
+          ]
+        },
+        "description": "Filter events dynamically from H2 database by vertical category and location."
+      }
+    },
+    {
+      "name": "3. Catalog - Get Event By Slug",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/api/events/sunburn-reloaded-hyderabad-arena",
+          "host": ["{{baseUrl}}"],
+          "path": ["api", "events", "sunburn-reloaded-hyderabad-arena"]
+        },
+        "description": "Fetch single event details with ticketTypes, performers, venue facilities, and schedule."
+      }
+    },
+    {
+      "name": "4. Metadata - Get Categories",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/api/categories",
+          "host": ["{{baseUrl}}"],
+          "path": ["api", "categories"]
+        }
+      }
+    },
+    {
+      "name": "5. Metadata - Get Cities",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/api/cities",
+          "host": ["{{baseUrl}}"],
+          "path": ["api", "cities"]
+        }
+      }
+    },
+    {
+      "name": "6. Payment - Create Booking & Payment Order",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "var jsonData = pm.response.json();",
+              "if (jsonData.internalPaymentId) {",
+              "    pm.collectionVariables.set('paymentId', jsonData.internalPaymentId);",
+              "}",
+              "if (jsonData.razorpayOrderId) {",
+              "    pm.collectionVariables.set('razorpayOrderId', jsonData.razorpayOrderId);",
+              "}",
+              "if (jsonData.bookingReference) {",
+              "    pm.collectionVariables.set('bookingReference', jsonData.bookingReference);",
+              "}"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "POST",
+        "header": [
+          { "key": "Content-Type", "value": "application/json" }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"eventId\": \"evt-hyd-01\",\n  \"eventTitle\": \"Sunburn Reloaded: Neon Horizon Arena 2026\",\n  \"eventDate\": \"Today, 5:00 PM\",\n  \"venue\": \"GMC Balayogi Athletic Stadium Grounds\",\n  \"ticketTierId\": \"tier-phase-vip\",\n  \"ticketTierName\": \"VIP Premium Zone\",\n  \"declaredPrice\": 3499,\n  \"quantity\": 2,\n  \"attendeeName\": \"Veera Reddy\",\n  \"attendeeEmail\": \"veera.reddy@ziniworld.demo\",\n  \"attendeePhone\": \"9876543210\",\n  \"attendeeCity\": \"Hyderabad\",\n  \"promoCode\": \"\",\n  \"notes\": \"Postman Integration Test\"\n}"
+        },
+        "url": {
+          "raw": "{{baseUrl}}/api/payments/create-order",
+          "host": ["{{baseUrl}}"],
+          "path": ["api", "payments", "create-order"]
+        },
+        "description": "Calculates authoritative pricing from H2 database, saves pending BookingOrder, and generates Razorpay Order."
+      }
+    },
+    {
+      "name": "7. Payment - Verify Payment & Confirm Reservation",
+      "request": {
+        "method": "POST",
+        "header": [
+          { "key": "Content-Type", "value": "application/json" }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"paymentId\": {{paymentId}},\n  \"razorpayOrderId\": \"{{razorpayOrderId}}\",\n  \"razorpayPaymentId\": \"pay_demo_test_9999\",\n  \"razorpaySignature\": \"demo_test_signature\",\n  \"bookingReference\": \"{{bookingReference}}\"\n}"
+        },
+        "url": {
+          "raw": "{{baseUrl}}/api/payments/verify",
+          "host": ["{{baseUrl}}"],
+          "path": ["api", "payments", "verify"]
+        },
+        "description": "Verifies HMAC signature, confirms BookingOrder in H2 DB, decrements event capacity, and issues official PaymentReceipt."
+      }
+    },
+    {
+      "name": "8. Bookings - Get My Bookings & E-Tickets",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/api/bookings/my-bookings?email=veera.reddy@ziniworld.demo",
+          "host": ["{{baseUrl}}"],
+          "path": ["api", "bookings", "my-bookings"],
+          "query": [
+            { "key": "email", "value": "veera.reddy@ziniworld.demo" }
+          ]
+        },
+        "description": "Returns all confirmed bookings and e-tickets for the user from the H2 database."
+      }
+    },
+    {
+      "name": "9. Bookings - Get Booking by Reference",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/api/bookings/{{bookingReference}}",
+          "host": ["{{baseUrl}}"],
+          "path": ["api", "bookings", "{{bookingReference}}"]
+        },
+        "description": "Retrieve direct booking record and QR ticket information."
+      }
+    },
+    {
+      "name": "10. QR - Generate & View Ticket QR Code",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/api/bookings/{{bookingReference}}/qr",
+          "host": ["{{baseUrl}}"],
+          "path": ["api", "bookings", "{{bookingReference}}", "qr"]
+        },
+        "description": "Generates and retrieves the secure digital QR token and live QR code image URL for stadium/venue entry gates."
+      }
+    },
+    {
+      "name": "11. QR - Check In Attendee via QR Scanner",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/api/bookings/{{bookingReference}}/check-in",
+          "host": ["{{baseUrl}}"],
+          "path": ["api", "bookings", "{{bookingReference}}", "check-in"]
+        },
+        "description": "Simulates gate scanner scanning the attendee's QR code and validating entry against H2 database."
+      }
+    },
+    {
+      "name": "12. Bookings - Cancel Booking",
+      "request": {
+        "method": "PATCH",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/api/bookings/{{bookingReference}}/cancel",
+          "host": ["{{baseUrl}}"],
+          "path": ["api", "bookings", "{{bookingReference}}", "cancel"]
+        },
+        "description": "Cancels confirmed booking and restores event ticket capacity in the H2 database."
+      }
+    }
+  ]
+}

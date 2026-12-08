@@ -1,0 +1,756 @@
+/* Events module styles are scoped to .events-scope to keep this experience isolated. */
+.events-scope {
+  background-color: #071326;
+  color: #f5f1e8;
+  font-family: 'Inter', 'Manrope', system-ui, -apple-system, sans-serif;
+  -webkit-tap-highlight-color: transparent;
+}
+.events-scope .rounded-xl { border-radius: 1rem; }
+.events-scope .rounded-2xl { border-radius: 1.25rem; }
+
+.events-scope ::-webkit-scrollbar { width: 8px; height: 8px; }
+.events-scope ::-webkit-scrollbar-track { background: #F1F3F5; }
+.events-scope ::-webkit-scrollbar-thumb { background: #CBD5E1; border-radius: 9999px; }
+.events-scope ::-webkit-scrollbar-thumb:hover { background: #94A3B8; }
+
+.events-scope .custom-scrollbar { scrollbar-width: thin; scrollbar-color: rgba(255,255,255,.4) rgba(0,0,0,.25); }
+.events-scope .custom-scrollbar::-webkit-scrollbar { width: 9px; height: 9px; }
+.events-scope .custom-scrollbar::-webkit-scrollbar-track { background: rgba(0,0,0,.25); border-radius: 9999px; }
+.events-scope .custom-scrollbar::-webkit-scrollbar-thumb { background: rgba(255,255,255,.4); border-radius: 9999px; }
+.events-scope .custom-scrollbar::-webkit-scrollbar-thumb:hover { background: rgba(255,255,255,.7); }
+
+.events-scope .custom-scrollbar-light { scrollbar-width: thin; scrollbar-color: #52657e #0b182a; }
+.events-scope .custom-scrollbar-light::-webkit-scrollbar { width: 8px; height: 8px; }
+.events-scope .custom-scrollbar-light::-webkit-scrollbar-track { background: #0b182a; border-radius: 9999px; }
+.events-scope .custom-scrollbar-light::-webkit-scrollbar-thumb { background: #52657e; border-radius: 9999px; }
+.events-scope .custom-scrollbar-light::-webkit-scrollbar-thumb:hover { background: #7186a1; }
+
+.events-scope .no-scrollbar::-webkit-scrollbar { display: none; }
+.events-scope .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+@media print {
+  .events-scope { background: #ffffff !important; color: #000000 !important; -webkit-print-color-adjust: exact !important; print-color-adjust: exact !important; }
+  .events-scope header, .events-scope footer, .events-scope nav, .events-scope button { display: none !important; }
+  .events-scope #printable-movie-ticket, .events-scope #printable-squad-pass { box-shadow: none !important; border: 1px solid #d1d5db !important; page-break-inside: avoid; margin: 0 auto; }
+}
+
+.events-scope .leaflet-container { isolation: isolate; z-index: 1 !important; }
+.events-scope .leaflet-pane { z-index: 10 !important; }
+.events-scope .leaflet-top, .events-scope .leaflet-bottom { z-index: 20 !important; }
+.events-scope .scrollbar-none,
+.events-scope .no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+.events-scope .scrollbar-none::-webkit-scrollbar,
+.events-scope .no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.events-scope {
+  --events-surface: #101f35;
+  --events-surface-raised: #152842;
+  --events-border: rgba(220, 178, 91, 0.24);
+  --events-text: #f8f6f0;
+  --events-muted: #aebdd0;
+  --events-gold: #e2b85c;
+  color: var(--events-text);
+  background-color: #071326 !important;
+  background-image:
+    radial-gradient(ellipse at 78% 8%, rgba(35, 67, 110, 0.28), transparent 38%),
+    radial-gradient(ellipse at 12% 42%, rgba(21, 48, 82, 0.2), transparent 42%),
+    linear-gradient(180deg, #09172b 0%, #071326 560px, #050e1d 100%);
+  background-position: center top;
+  background-size: 100% auto;
+  background-repeat: no-repeat;
+}
+
+.events-scope .bg-white,
+.events-scope .bg-surface {
+  background-color: var(--events-surface) !important;
+}
+
+.events-scope .bg-gray-50,
+.events-scope .bg-gray-100,
+.events-scope .bg-background {
+  background-color: var(--events-surface-raised) !important;
+}
+
+.events-scope .bg-gray-100\/90,
+.events-scope input:focus {
+  background-color: var(--events-surface-raised) !important;
+}
+
+.events-scope .text-brandText,
+.events-scope .text-gray-900,
+.events-scope .text-gray-800,
+.events-scope .text-gray-700 {
+  color: var(--events-text) !important;
+}
+
+.events-scope .text-brandText-secondary,
+.events-scope .text-brandText-muted,
+.events-scope .text-gray-600,
+.events-scope .text-gray-500,
+.events-scope .text-gray-400 {
+  color: var(--events-muted) !important;
+}
+
+.events-scope .text-primary,
+.events-scope .text-primary-600,
+.events-scope .text-primary-700 {
+  color: var(--events-gold) !important;
+}
+
+.events-scope .bg-primary,
+.events-scope .bg-primary-600,
+.events-scope .bg-rose-600 {
+  background-color: #b68b49 !important;
+}
+
+.events-scope .border-border,
+.events-scope .border-border\/50,
+.events-scope .border-border\/60,
+.events-scope .border-border\/80,
+.events-scope .border-gray-100,
+.events-scope .border-gray-200 {
+  border-color: var(--events-border) !important;
+}
+
+.events-scope input,
+.events-scope select,
+.events-scope textarea {
+  color: var(--events-text);
+  background-color: #0c1b2e;
+  border-color: var(--events-border);
+}
+
+.events-scope input::placeholder,
+.events-scope textarea::placeholder {
+  color: #9aaec4;
+}
+
+.events-scope .hover\:bg-gray-50:hover,
+.events-scope .hover\:bg-gray-100:hover,
+.events-scope .hover\:bg-gray-200\/80:hover {
+  background-color: #203650 !important;
+}
+
+.events-scope .hover\:text-brandText:hover,
+.events-scope .hover\:text-primary:hover {
+  color: var(--events-gold) !important;
+}
+
+.events-scope .shadow-card,
+.events-scope .shadow-card-hover {
+  box-shadow: 0 16px 38px rgba(0, 0, 0, 0.28);
+}
+
+.events-scope .bg-gradient-to-r.from-gray-50 {
+  background-image: linear-gradient(100deg, #13243b, #1b304b) !important;
+}
+
+.events-scope .bg-gray-100.text-gray-700 {
+  color: #e9d8bb !important;
+  background-color: #263750 !important;
+}
+
+.events-scope .bg-white\/95 {
+  background-color: rgba(27, 18, 21, 0.95) !important;
+}
+
+.events-scope .bg-white\/20 {
+  background-color: rgba(255, 255, 255, 0.16) !important;
+}
+
+.events-scope .text-rose-300 {
+  color: #f0c77e !important;
+}
+
+.events-scope main {
+  color: var(--events-text);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .events-scope {
+    animation: events-backdrop-drift 18s ease-in-out infinite;
+  }
+
+  .events-scope main {
+    animation: events-content-enter 520ms ease-out both;
+  }
+
+  @keyframes events-backdrop-drift {
+    0%, 100% { background-position: center top, center top; }
+    50% { background-position: center top, center 14px; }
+  }
+
+  @keyframes events-content-enter {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+}
+
+/* Tendy & Trendy premium ticketing palette */
+.events-scope .bg-primary,
+.events-scope .bg-primary-600,
+.events-scope .bg-rose-600 { background-color: #c99a43 !important; }
+.events-scope .hover\\:bg-primary:hover { background-color: #d9aa53 !important; }
+.events-scope a:focus-visible,
+.events-scope button:focus-visible { outline-color: #e2b85c; }
+
+
+/* Updated Tendy & Trendy Tickets nightlife visuals, recolored for Tendy & Trendy's navy-and-gold brand. */
+/* Nightlife ambient lighting. All motion is transform, opacity, or filter only. */
+.nightlife-theme {
+  color: #f8f6f0;
+  background-color: #071326 !important;
+  background-image: linear-gradient(132deg, #071326 0%, #10243e 54%, #071326 100%);
+}
+
+.nightlife-theme .bg-white,
+.nightlife-theme [class^="bg-white/"],
+.nightlife-theme [class*=" bg-white/"] {
+  background-color: rgba(16, 31, 53, 0.92) !important;
+}
+
+.nightlife-theme header,
+.nightlife-theme footer {
+  background-color: rgba(7, 19, 38, 0.97) !important;
+}
+
+.nightlife-theme [class~="bg-gray-50"],
+.nightlife-theme [class~="bg-gray-100"],
+.nightlife-theme [class^="bg-gray-50/"],
+.nightlife-theme [class*=" bg-gray-50/"],
+.nightlife-theme [class^="bg-gray-100/"],
+.nightlife-theme [class*=" bg-gray-100/"] {
+  background-color: rgba(21, 40, 66, 0.92) !important;
+}
+
+.nightlife-theme .text-brandText { color: #f8f6f0 !important; }
+.nightlife-theme .text-brandText-secondary { color: #b7c5d8 !important; }
+.nightlife-theme .text-brandText-muted { color: #9aacc2 !important; }
+.nightlife-theme [class*="border-border"],
+.nightlife-theme [class*="border-[#ECECEF]"] {
+  border-color: rgba(220, 178, 91, 0.24) !important;
+}
+
+.nightlife-theme input:not([type="checkbox"]):not([type="radio"]),
+.nightlife-theme select,
+.nightlife-theme textarea {
+  color: #f8f6f0;
+  background-color: #0c1b2e !important;
+  border-color: rgba(31, 41, 55, 0.2) !important;
+}
+
+.nightlife-theme input::placeholder,
+.nightlife-theme textarea::placeholder {
+  color: #9aacc2;
+}
+
+.events-scope :is(.bg-gray-900, .bg-gray-950, .bg-slate-900, .bg-slate-950, .bg-black, [class*="from-gray-900"], [class*="from-gray-950"], [class*="from-slate-900"], [class*="from-slate-950"], [class*="from-black/"]) .text-primary {
+  color: #ff8295 !important;
+}
+
+.nightlife-party-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+  pointer-events: none;
+  isolation: isolate;
+  background:
+    radial-gradient(ellipse at 50% 115%, rgba(201, 154, 67, 0.18), transparent 55%),
+    #071326;
+}
+
+.nightlife-party-backdrop.is-paused *,
+.nightlife-party-backdrop.is-reduced-motion * {
+  animation-play-state: paused !important;
+}
+
+.nightlife-party-beams {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  opacity: 0.78;
+  mix-blend-mode: screen;
+  translate: var(--party-parallax-x, 0px) var(--party-parallax-y, 0px);
+}
+
+.nightlife-party-beam {
+  position: absolute;
+  top: -12vh;
+  left: 4%;
+  width: 20vw;
+  min-width: 150px;
+  height: 110vh;
+  transform-origin: 50% 0;
+  opacity: 0.3;
+  filter: blur(7px) hue-rotate(0deg);
+  background: linear-gradient(180deg, var(--beam-color), transparent 76%);
+  clip-path: polygon(43% 0, 57% 0, 100% 100%, 0 100%);
+  animation: nightlife-beam-sweep var(--party-beam-duration) ease-in-out infinite alternate;
+}
+
+.nightlife-party-beam:nth-child(2) { left: 20%; animation-delay: -3s; }
+.nightlife-party-beam:nth-child(3) { left: 37%; animation-delay: -8s; }
+.nightlife-party-beam:nth-child(4) { left: 53%; animation-delay: -5s; }
+.nightlife-party-beam:nth-child(5) { left: 70%; animation-delay: -11s; }
+.nightlife-party-beam:nth-child(6) { left: 84%; animation-delay: -2s; }
+
+.nightlife-party-beam:nth-child(even) {
+  animation-direction: alternate-reverse;
+}
+
+.nightlife-party-floor {
+  position: absolute;
+  inset: auto -10% -30% -10%;
+  height: 60vh;
+  opacity: 0.52;
+  filter: hue-rotate(0deg);
+  translate: var(--party-parallax-x, 0px) var(--party-parallax-y, 0px);
+  background: radial-gradient(ellipse at center, rgba(201, 154, 67, 0.5), rgba(34, 211, 238, 0.12) 36%, transparent 72%);
+  animation: nightlife-floor-glow var(--party-floor-duration) ease-in-out infinite alternate;
+}
+
+.nightlife-disco-string {
+  position: absolute;
+  z-index: 1;
+  top: 0;
+  right: clamp(24px, 8vw, 130px);
+  width: 2px;
+  height: 88px;
+  background: linear-gradient(#fdf4ff, rgba(255, 255, 255, 0.2));
+  transform-origin: 50% 0;
+  translate: var(--party-parallax-x, 0px) var(--party-parallax-y, 0px);
+  animation: nightlife-ball-sway var(--party-ball-sway-duration) ease-in-out infinite alternate;
+}
+
+.nightlife-disco-ball {
+  position: absolute;
+  top: 82px;
+  left: 50%;
+  width: 54px;
+  height: 54px;
+  border: 1px solid rgba(255, 255, 255, 0.7);
+  border-radius: 50%;
+  background:
+    radial-gradient(circle at 30% 25%, #fff 0 3%, transparent 8%),
+    repeating-linear-gradient(0deg, transparent 0 8px, rgba(255, 255, 255, 0.8) 9px 10px, rgba(117, 204, 255, 0.2) 11px 14px),
+    repeating-linear-gradient(90deg, #25304d 0 8px, #d6e8f7 9px 11px, #45416d 12px 18px);
+  box-shadow: 0 0 24px rgba(226, 184, 92, 0.32), 0 0 50px rgba(34, 211, 238, 0.16);
+  transform: translateX(-50%);
+  animation: nightlife-ball-spin var(--party-ball-duration) linear infinite;
+}
+
+.nightlife-neon-headline {
+  color: #fff;
+  text-shadow: 0 0 8px rgba(244, 114, 182, 0.85), 0 0 25px rgba(217, 70, 239, 0.45);
+  animation: nightlife-neon-flicker var(--party-neon-duration) ease-in-out infinite;
+}
+
+.nightlife-neon-headline span {
+  color: #f9a8d4;
+  text-shadow: 0 0 8px rgba(249, 168, 212, 0.95), 0 0 30px rgba(232, 121, 249, 0.62);
+}
+
+.nightlife-hero-spotlight {
+  opacity: 0.72;
+  background: radial-gradient(circle 210px at var(--spot-x) var(--spot-y), rgba(255, 255, 255, 0.2), transparent 78%);
+}
+
+.nightlife-floating-notes {
+  z-index: 1;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.nightlife-floating-note {
+  position: absolute;
+  bottom: 13%;
+  width: 18px;
+  height: 18px;
+  color: rgba(240, 171, 252, 0.82);
+  opacity: 0;
+  filter: drop-shadow(0 0 8px rgba(217, 70, 239, 0.6));
+  animation: nightlife-note-float var(--party-notes-duration) ease-in infinite;
+}
+
+.nightlife-string-lights::before {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 1px;
+  content: "";
+  background: rgba(255, 255, 255, 0.45);
+}
+
+.nightlife-string-lights span {
+  position: relative;
+  top: 3px;
+  width: 5px;
+  height: 7px;
+  border-radius: 50%;
+  opacity: 0.85;
+  background: #fef08a;
+  box-shadow: 0 0 9px rgba(254, 240, 138, 0.8);
+  animation: nightlife-light-twinkle var(--party-light-duration) ease-in-out infinite alternate;
+}
+
+.nightlife-string-lights span:nth-child(3n) { background: #f0abfc; animation-delay: -0.8s; }
+.nightlife-string-lights span:nth-child(3n + 1) { background: #67e8f9; animation-delay: -1.5s; }
+
+.nightlife-equalizer-bar {
+  display: block;
+  width: 4px;
+  height: 22px;
+  border-radius: 999px;
+  transform-origin: 50% 100%;
+  opacity: 0.72;
+  background: linear-gradient(to top, #22d3ee, #f0abfc);
+  animation: nightlife-equalizer var(--party-equalizer-duration) ease-in-out infinite alternate;
+}
+
+.nightlife-equalizer-bar:nth-child(3n) { height: 34px; animation-delay: -0.25s; }
+.nightlife-equalizer-bar:nth-child(4n) { height: 14px; animation-delay: -0.5s; }
+.nightlife-equalizer-bar:nth-child(5n) { height: 28px; animation-delay: -0.36s; }
+
+.nightlife-waveform {
+  position: absolute;
+  z-index: 2;
+  right: 5%;
+  bottom: 23%;
+  left: 32%;
+  display: flex;
+  height: clamp(72px, 12vh, 118px);
+  align-items: center;
+  justify-content: space-between;
+  gap: 4px;
+  opacity: 0.68;
+  pointer-events: none;
+}
+
+.nightlife-waveform::before {
+  position: absolute;
+  inset: 50% 0 auto;
+  height: 1px;
+  content: "";
+  background: linear-gradient(90deg, transparent, rgba(103, 232, 249, 0.5), rgba(240, 171, 252, 0.5), transparent);
+}
+
+.nightlife-waveform-bar {
+  z-index: 1;
+  width: auto;
+  max-width: 8px;
+  min-width: 2px;
+  flex: 1;
+  border-radius: 999px;
+  transform-origin: 50% 50%;
+}
+
+.nightlife-waveform.is-wave-paused .nightlife-waveform-bar,
+.nightlife-hero.is-wave-paused .nightlife-equalizer-bar {
+  animation-play-state: paused !important;
+}
+
+.nightlife-badge-shine {
+  animation: nightlife-badge-shine var(--party-badge-duration, 0.65s) ease-out 1 both;
+}
+
+.nightlife-hero.is-calm-mode .nightlife-neon-headline,
+.nightlife-hero.is-calm-mode .nightlife-string-lights span,
+.nightlife-hero.is-calm-mode .nightlife-equalizer-bar,
+.nightlife-hero.is-calm-mode .nightlife-hero-spotlight,
+.nightlife-hero.is-calm-mode .nightlife-floating-notes {
+  animation: none !important;
+}
+
+.nightlife-hero.is-calm-mode .nightlife-hero-spotlight { opacity: 0; }
+.nightlife-hero.is-calm-mode .nightlife-floating-notes { display: none; }
+.nightlife-hero.is-calm-mode .nightlife-string-lights span,
+.nightlife-hero.is-calm-mode .nightlife-equalizer-bar { opacity: 0.7; }
+
+.nightlife-cursor-effects {
+  position: fixed;
+  inset: 0;
+  z-index: 1;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.nightlife-cursor-glow {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 300px;
+  height: 300px;
+  opacity: 0;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(226, 184, 92, 0.13), rgba(34, 211, 238, 0.055) 38%, transparent 72%);
+  mix-blend-mode: screen;
+  will-change: transform, opacity;
+}
+
+.nightlife-particle-canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  mix-blend-mode: screen;
+}
+
+.nightlife-card-tilt-layer {
+  --card-tilt-x: 0deg;
+  --card-tilt-y: 0deg;
+  --card-gloss-x: 50%;
+  --card-gloss-y: 50%;
+  position: relative;
+  transform: perspective(1100px) rotateX(var(--card-tilt-x)) rotateY(var(--card-tilt-y));
+  transform-style: preserve-3d;
+  transition: transform 320ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.nightlife-card-tilt-layer::after {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  border-radius: inherit;
+  content: "";
+  opacity: 0;
+  pointer-events: none;
+  background: radial-gradient(circle at var(--card-gloss-x) var(--card-gloss-y), rgba(255, 255, 255, 0.2), transparent 48%);
+  transition: opacity 200ms ease;
+}
+
+.nightlife-party-active .nightlife-venue-card:hover .nightlife-card-tilt-layer::after {
+  opacity: 1;
+}
+
+.nightlife-party-active .nightlife-venue-card:hover .nightlife-card-tilt-layer {
+  transition-duration: 120ms;
+}
+
+.nightlife-sponsored-pulse {
+  animation: nightlife-sponsored-glow 3.4s ease-in-out infinite alternate;
+}
+
+@keyframes nightlife-sponsored-glow {
+  from { filter: drop-shadow(0 0 1px rgba(217, 70, 239, 0.12)); }
+  to { filter: drop-shadow(0 0 8px rgba(217, 70, 239, 0.32)); }
+}
+
+@keyframes nightlife-beam-sweep {
+  from { transform: rotate(-24deg); opacity: 0.22; filter: blur(8px) hue-rotate(-18deg); }
+  to { transform: rotate(24deg); opacity: 0.58; filter: blur(4px) hue-rotate(24deg); }
+}
+
+@keyframes nightlife-floor-glow {
+  from { transform: scale(0.92); opacity: 0.32; filter: hue-rotate(-35deg); }
+  to { transform: scale(1.08); opacity: 0.62; filter: hue-rotate(35deg); }
+}
+
+@keyframes nightlife-ball-sway {
+  from { transform: rotate(-5deg); }
+  to { transform: rotate(5deg); }
+}
+
+@keyframes nightlife-ball-spin {
+  from { transform: translateX(-50%) rotate(0deg); }
+  to { transform: translateX(-50%) rotate(360deg); }
+}
+
+@keyframes nightlife-neon-flicker {
+  0%, 96%, 100% { opacity: 1; filter: brightness(1); }
+  97% { opacity: 0.82; filter: brightness(0.85); }
+  98% { opacity: 1; filter: brightness(1.15); }
+}
+
+@keyframes nightlife-light-twinkle {
+  from { opacity: 0.48; transform: scale(0.82); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+@keyframes nightlife-equalizer {
+  from { transform: scaleY(0.35); opacity: 0.45; }
+  to { transform: scaleY(1); opacity: 0.95; }
+}
+
+@keyframes nightlife-badge-shine {
+  from { filter: brightness(1.5); transform: translateY(3px); }
+  to { filter: brightness(1); transform: translateY(0); }
+}
+
+@keyframes nightlife-note-float {
+  0% { transform: translate3d(0, 0, 0) rotate(-12deg); opacity: 0; }
+  15% { opacity: 0.65; }
+  85% { opacity: 0.5; }
+  100% { transform: translate3d(12px, -150px, 0) rotate(12deg); opacity: 0; }
+}
+
+@media (max-width: 640px) {
+  .nightlife-party-beam:nth-child(n + 5) { display: none; }
+  .nightlife-disco-string { right: 32px; opacity: 0.75; }
+  .nightlife-disco-ball { width: 40px; height: 40px; }
+  .nightlife-hero-spotlight { display: none; }
+  .nightlife-waveform { right: 7%; bottom: 27%; left: 7%; gap: 3px; height: 72px; opacity: 0.45; }
+  .nightlife-waveform-bar:nth-child(n + 41) { display: none; }
+}
+
+@media (hover: none), (pointer: coarse), (prefers-reduced-motion: reduce) {
+  .nightlife-cursor-effects {
+    display: none;
+  }
+
+  .nightlife-card-tilt-layer {
+    transform: none !important;
+  }
+
+  .nightlife-card-tilt-layer::after {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .nightlife-party-backdrop *,
+  .nightlife-hero *,
+  .nightlife-neon-headline,
+  .nightlife-sponsored-pulse {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Safe reduced motion override */
+@media (prefers-reduced-motion: reduce) {
+  .events-scope *,
+  .events-scope::before,
+  .events-scope::after,
+  .events-scope *::before,
+  .events-scope *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* High Fidelity Print Styles for Movie Tickets */
+@media print {
+  .events-scope {
+    background: #ffffff !important;
+    color: #000000 !important;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+
+  .events-scope header,
+  .events-scope footer,
+  .events-scope nav,
+  .events-scope button {
+    display: none !important;
+  }
+
+  .events-scope #printable-movie-ticket,
+  .events-scope #printable-squad-pass {
+    box-shadow: none !important;
+    border: 1px solid #d1d5db !important;
+    page-break-inside: avoid;
+    margin: 0 auto;
+  }
+}
+
+/* Leaflet Map isolation: prevents map panes and tiles from overlapping sticky headers or modals */
+.events-scope .leaflet-container {
+  isolation: isolate;
+  z-index: 1 !important;
+}
+
+.events-scope .leaflet-pane {
+  z-index: 10 !important;
+}
+
+.events-scope .leaflet-top,
+.events-scope .leaflet-bottom {
+  z-index: 20 !important;
+}
+
+.events-scope [class~="bg-white"] {
+  background-color: var(--events-surface) !important;
+}
+
+.events-scope [class^="bg-white/"],
+.events-scope [class*=" bg-white/"] {
+  background-color: rgba(21, 40, 66, 0.82) !important;
+}
+
+.events-scope [class~="bg-white/5"],
+.events-scope [class~="bg-white/10"],
+.events-scope [class~="bg-white/15"],
+.events-scope [class~="bg-white/20"],
+.events-scope [class~="bg-white/25"],
+.events-scope [class~="bg-white/30"],
+.events-scope [class~="bg-white/40"],
+.events-scope [class~="bg-white/[0.03]"] {
+  background-color: rgba(21, 40, 66, 0.24) !important;
+}
+
+.events-scope [class~="bg-gray-50"],
+.events-scope [class^="bg-gray-50/"],
+.events-scope [class*=" bg-gray-50/"],
+.events-scope [class~="bg-slate-50"],
+.events-scope [class^="bg-slate-50/"],
+.events-scope [class*=" bg-slate-50/"] {
+  background-color: var(--events-surface-raised) !important;
+}
+
+.events-scope [class~="bg-gray-100"],
+.events-scope [class^="bg-gray-100/"],
+.events-scope [class*=" bg-gray-100/"],
+.events-scope [class~="bg-slate-100"],
+.events-scope [class^="bg-slate-100/"],
+.events-scope [class*=" bg-slate-100/"] {
+  background-color: #1a2e47 !important;
+}
+
+.events-scope [class~="bg-gray-200"],
+.events-scope [class^="bg-gray-200/"],
+.events-scope [class*=" bg-gray-200/"],
+.events-scope [class~="bg-slate-200"],
+.events-scope [class^="bg-slate-200/"],
+.events-scope [class*=" bg-slate-200/"] {
+  background-color: #263a54 !important;
+}
+
+.events-scope [class*="hover:bg-white"]:hover,
+.events-scope [class*="hover:bg-gray-50"]:hover,
+.events-scope [class*="hover:bg-gray-100"]:hover,
+.events-scope [class*="hover:bg-gray-200"]:hover {
+  background-color: #203650 !important;
+}
+
+.events-scope [class*="focus:bg-white"]:focus {
+  background-color: var(--events-surface-raised) !important;
+}
+
+.events-scope [class~="text-slate-700"],
+.events-scope [class~="text-slate-800"],
+.events-scope [class~="text-zinc-700"],
+.events-scope [class~="text-zinc-800"] {
+  color: var(--events-muted) !important;
+}
+
+.events-scope ::-webkit-scrollbar-track {
+  background: #0b182a;
+}
+
+.events-scope ::-webkit-scrollbar-thumb {
+  background: #52657e;
+}
+
+.events-scope ::-webkit-scrollbar-thumb:hover {
+  background: #7186a1;
+}

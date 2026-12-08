@@ -1,0 +1,818 @@
+{
+  "categories": [
+    {
+      "id": "corporate",
+      "slug": "corporate-business",
+      "name": "Corporate Events",
+      "shortName": "Corporate",
+      "icon": "BriefcaseBusiness",
+      "image": "https://images.unsplash.com/photo-1511578314322-379afb476865?auto=format&fit=crop&w=1000&q=85",
+      "description": "Professional spaces for meetings, conferences and company celebrations.",
+      "subTypes": [
+        "Business Meets",
+        "Seminars",
+        "Conferences",
+        "Exhibitions",
+        "Product Launches",
+        "Dealers Meets",
+        "Medical Programmes",
+        "Educational Programmes",
+        "Management Programmes",
+        "Training Programmes",
+        "Interview Sessions",
+        "Meetings & Training"
+      ]
+    },
+    {
+      "id": "individual",
+      "slug": "individual-functions",
+      "name": "Individual Functions",
+      "shortName": "Celebrations",
+      "icon": "Cake",
+      "image": "https://images.unsplash.com/photo-1530103862676-de8c9debad1d?auto=format&fit=crop&w=1000&q=85",
+      "description": "Make personal milestones memorable with a venue for every occasion.",
+      "subTypes": [
+        "Birthdays",
+        "Cradle Ceremony",
+        "Half-Saree / Dhoti / Voni functions",
+        "Graduation Celebrations",
+        "Retirement Farewells",
+        "Haldi Ceremony"
+      ]
+    },
+    {
+      "id": "couple",
+      "slug": "couple-functions",
+      "name": "Couple Functions",
+      "shortName": "Couple",
+      "icon": "HeartHandshake",
+      "image": "https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1000&q=85",
+      "description": "Find a beautiful setting for weddings, engagements and anniversaries.",
+      "subTypes": [
+        "Weddings & Receptions",
+        "Engagements",
+        "Anniversaries",
+        "60th Anniversaries",
+        "Cocktail Parties",
+        "Sangeet / Mehendi"
+      ]
+    },
+    {
+      "id": "social",
+      "slug": "social-other-events",
+      "name": "Social & Other Events",
+      "shortName": "Social",
+      "icon": "UsersRound",
+      "image": "https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=1000&q=85",
+      "description": "Gather friends, family and colleagues for the moments that bring you together.",
+      "subTypes": [
+        "Kitty Parties",
+        "House Warming Parties",
+        "Annual Meets",
+        "Team Outings",
+        "Other custom events",
+        "Parties & Celebrations"
+      ]
+    },
+    {
+      "id": "outdoor",
+      "slug": "outdoor-events",
+      "name": "Outdoor Events",
+      "shortName": "Outdoor",
+      "icon": "Trees",
+      "image": "https://images.unsplash.com/photo-1519167758481-83f550bb49b3?auto=format&fit=crop&w=1000&q=85",
+      "description": "Open-air lawns and garden venues for celebrations under the sky.",
+      "subTypes": [
+        "Outdoor Weddings & Receptions",
+        "Outdoor Engagements",
+        "House Warming Parties",
+        "Annual Meets",
+        "Team Outings",
+        "More outdoor events"
+      ]
+    }
+  ],
+  "venues": [
+    {
+      "id": "pearl-grand-banquet",
+      "slug": "pearl-grand-banquet",
+      "name": "The Pearl Grand",
+      "city": "Hyderabad",
+      "area": "Banjara Hills",
+      "address": "Banjara Hills, Hyderabad, Telangana",
+      "categorySlugs": [
+        "corporate-business",
+        "individual-functions",
+        "couple-functions"
+      ],
+      "capacity": 600,
+      "startingPrice": 85000,
+      "rating": 4.8,
+      "reviewCount": 128,
+      "popularity": 96,
+      "type": "indoor",
+      "ac": true,
+      "parking": true,
+      "catering": "in-house",
+      "decoration": true,
+      "image": "https://images.unsplash.com/photo-1519167758481-83f550bb49b3?auto=format&fit=crop&w=1400&q=85",
+      "gallery": [
+        "https://images.unsplash.com/photo-1519167758481-83f550bb49b3?auto=format&fit=crop&w=1400&q=85",
+        "https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?auto=format&fit=crop&w=1400&q=85",
+        "https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=1400&q=85"
+      ],
+      "description": "An elegant, full-service ballroom for milestone celebrations and polished corporate gatherings.",
+      "amenities": [
+        "Central air conditioning",
+        "Valet parking",
+        "Bridal suite",
+        "In-house catering",
+        "Stage and AV"
+      ],
+      "packages": [
+        {
+          "name": "Venue only",
+          "price": 85000,
+          "detail": "Venue access with standard seating and event support."
+        },
+        {
+          "name": "Classic celebration",
+          "price": 110000,
+          "detail": "Venue, welcome service and curated decor."
+        },
+        {
+          "name": "Signature experience",
+          "price": 150000,
+          "detail": "Premium setup with catering coordination and event host."
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Ananya R.",
+          "rating": 5,
+          "text": "Thoughtful team, lovely space and a smooth event from start to finish."
+        },
+        {
+          "name": "Rahul M.",
+          "rating": 4,
+          "text": "Great location and flexible packages. Our guests had a wonderful time."
+        }
+      ],
+      "latitude": 17.385,
+      "longitude": 78.4867
+    },
+    {
+      "id": "summit-convention-centre",
+      "slug": "summit-convention-centre",
+      "name": "Summit Convention Centre",
+      "city": "Hyderabad",
+      "area": "HITEC City",
+      "address": "HITEC City, Hyderabad, Telangana",
+      "categorySlugs": [
+        "corporate-business",
+        "social-other-events"
+      ],
+      "capacity": 1200,
+      "startingPrice": 150000,
+      "rating": 4.7,
+      "reviewCount": 94,
+      "popularity": 91,
+      "type": "indoor",
+      "ac": true,
+      "parking": true,
+      "catering": "both",
+      "decoration": true,
+      "image": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1400&q=85",
+      "gallery": [
+        "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1400&q=85",
+        "https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?auto=format&fit=crop&w=1400&q=85",
+        "https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=1400&q=85"
+      ],
+      "description": "A modern convention destination with adaptable halls and event-ready technology.",
+      "amenities": [
+        "Multiple halls",
+        "LED screens",
+        "Breakout rooms",
+        "Ample parking",
+        "Catering partners"
+      ],
+      "packages": [
+        {
+          "name": "Venue only",
+          "price": 150000,
+          "detail": "Venue access with standard seating and event support."
+        },
+        {
+          "name": "Classic celebration",
+          "price": 175000,
+          "detail": "Venue, welcome service and curated decor."
+        },
+        {
+          "name": "Signature experience",
+          "price": 215000,
+          "detail": "Premium setup with catering coordination and event host."
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Ananya R.",
+          "rating": 5,
+          "text": "Thoughtful team, lovely space and a smooth event from start to finish."
+        },
+        {
+          "name": "Rahul M.",
+          "rating": 4,
+          "text": "Great location and flexible packages. Our guests had a wonderful time."
+        }
+      ],
+      "latitude": 17.385,
+      "longitude": 78.4867
+    },
+    {
+      "id": "gardenia-celebration-lawn",
+      "slug": "gardenia-celebration-lawn",
+      "name": "Gardenia Celebration Lawn",
+      "city": "Hyderabad",
+      "area": "Gachibowli",
+      "address": "Gachibowli, Hyderabad, Telangana",
+      "categorySlugs": [
+        "individual-functions",
+        "couple-functions",
+        "outdoor-events"
+      ],
+      "capacity": 800,
+      "startingPrice": 110000,
+      "rating": 4.9,
+      "reviewCount": 156,
+      "popularity": 99,
+      "type": "outdoor",
+      "ac": false,
+      "parking": true,
+      "catering": "both",
+      "decoration": true,
+      "image": "https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=1400&q=85",
+      "gallery": [
+        "https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=1400&q=85",
+        "https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?auto=format&fit=crop&w=1400&q=85",
+        "https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=1400&q=85"
+      ],
+      "description": "A leafy garden venue with a spacious lawn, warm lighting and room for grand celebrations.",
+      "amenities": [
+        "Landscaped lawn",
+        "Power backup",
+        "Parking",
+        "Outdoor stage",
+        "Catering options"
+      ],
+      "packages": [
+        {
+          "name": "Venue only",
+          "price": 110000,
+          "detail": "Venue access with standard seating and event support."
+        },
+        {
+          "name": "Classic celebration",
+          "price": 135000,
+          "detail": "Venue, welcome service and curated decor."
+        },
+        {
+          "name": "Signature experience",
+          "price": 175000,
+          "detail": "Premium setup with catering coordination and event host."
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Ananya R.",
+          "rating": 5,
+          "text": "Thoughtful team, lovely space and a smooth event from start to finish."
+        },
+        {
+          "name": "Rahul M.",
+          "rating": 4,
+          "text": "Great location and flexible packages. Our guests had a wonderful time."
+        }
+      ],
+      "latitude": 17.385,
+      "longitude": 78.4867
+    },
+    {
+      "id": "grand-heritage-hall",
+      "slug": "grand-heritage-hall",
+      "name": "Grand Heritage Hall",
+      "city": "Hyderabad",
+      "area": "Jubilee Hills",
+      "address": "Jubilee Hills, Hyderabad, Telangana",
+      "categorySlugs": [
+        "individual-functions",
+        "couple-functions",
+        "social-other-events"
+      ],
+      "capacity": 450,
+      "startingPrice": 72000,
+      "rating": 4.6,
+      "reviewCount": 82,
+      "popularity": 84,
+      "type": "indoor",
+      "ac": true,
+      "parking": true,
+      "catering": "in-house",
+      "decoration": true,
+      "image": "https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?auto=format&fit=crop&w=1400&q=85",
+      "gallery": [
+        "https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?auto=format&fit=crop&w=1400&q=85",
+        "https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?auto=format&fit=crop&w=1400&q=85",
+        "https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=1400&q=85"
+      ],
+      "description": "A refined hall with classic detailing and a dedicated team for intimate, personal occasions.",
+      "amenities": [
+        "Air conditioning",
+        "In-house kitchen",
+        "Guest suites",
+        "Valet parking",
+        "Stage lighting"
+      ],
+      "packages": [
+        {
+          "name": "Venue only",
+          "price": 72000,
+          "detail": "Venue access with standard seating and event support."
+        },
+        {
+          "name": "Classic celebration",
+          "price": 97000,
+          "detail": "Venue, welcome service and curated decor."
+        },
+        {
+          "name": "Signature experience",
+          "price": 137000,
+          "detail": "Premium setup with catering coordination and event host."
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Ananya R.",
+          "rating": 5,
+          "text": "Thoughtful team, lovely space and a smooth event from start to finish."
+        },
+        {
+          "name": "Rahul M.",
+          "rating": 4,
+          "text": "Great location and flexible packages. Our guests had a wonderful time."
+        }
+      ],
+      "latitude": 17.385,
+      "longitude": 78.4867
+    },
+    {
+      "id": "skyline-rooftop-terrace",
+      "slug": "skyline-rooftop-terrace",
+      "name": "Skyline Rooftop Terrace",
+      "city": "Hyderabad",
+      "area": "Financial District",
+      "address": "Financial District, Hyderabad, Telangana",
+      "categorySlugs": [
+        "corporate-business",
+        "social-other-events",
+        "outdoor-events"
+      ],
+      "capacity": 320,
+      "startingPrice": 55000,
+      "rating": 4.5,
+      "reviewCount": 73,
+      "popularity": 79,
+      "type": "outdoor",
+      "ac": false,
+      "parking": true,
+      "catering": "outside",
+      "decoration": true,
+      "image": "https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=1400&q=85",
+      "gallery": [
+        "https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=1400&q=85",
+        "https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?auto=format&fit=crop&w=1400&q=85",
+        "https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=1400&q=85"
+      ],
+      "description": "A city-view rooftop for launches, mixers and relaxed evening celebrations.",
+      "amenities": [
+        "Panoramic skyline",
+        "Covered lounge",
+        "AV setup",
+        "Flexible catering",
+        "Dedicated event host"
+      ],
+      "packages": [
+        {
+          "name": "Venue only",
+          "price": 55000,
+          "detail": "Venue access with standard seating and event support."
+        },
+        {
+          "name": "Classic celebration",
+          "price": 80000,
+          "detail": "Venue, welcome service and curated decor."
+        },
+        {
+          "name": "Signature experience",
+          "price": 120000,
+          "detail": "Premium setup with catering coordination and event host."
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Ananya R.",
+          "rating": 5,
+          "text": "Thoughtful team, lovely space and a smooth event from start to finish."
+        },
+        {
+          "name": "Rahul M.",
+          "rating": 4,
+          "text": "Great location and flexible packages. Our guests had a wonderful time."
+        }
+      ],
+      "latitude": 17.385,
+      "longitude": 78.4867
+    },
+    {
+      "id": "willow-creek-resort",
+      "slug": "willow-creek-resort",
+      "name": "Willow Creek Resort",
+      "city": "Hyderabad",
+      "area": "Shamirpet",
+      "address": "Shamirpet, Hyderabad, Telangana",
+      "categorySlugs": [
+        "individual-functions",
+        "couple-functions",
+        "social-other-events",
+        "outdoor-events"
+      ],
+      "capacity": 1000,
+      "startingPrice": 135000,
+      "rating": 4.8,
+      "reviewCount": 119,
+      "popularity": 89,
+      "type": "outdoor",
+      "ac": true,
+      "parking": true,
+      "catering": "both",
+      "decoration": true,
+      "image": "https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=1400&q=85",
+      "gallery": [
+        "https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=1400&q=85",
+        "https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?auto=format&fit=crop&w=1400&q=85",
+        "https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=1400&q=85"
+      ],
+      "description": "A resort-style venue with garden lawns, indoor halls and comfortable guest accommodation.",
+      "amenities": [
+        "Garden lawns",
+        "Indoor hall",
+        "Guest rooms",
+        "Poolside area",
+        "Catering kitchen"
+      ],
+      "packages": [
+        {
+          "name": "Venue only",
+          "price": 135000,
+          "detail": "Venue access with standard seating and event support."
+        },
+        {
+          "name": "Classic celebration",
+          "price": 160000,
+          "detail": "Venue, welcome service and curated decor."
+        },
+        {
+          "name": "Signature experience",
+          "price": 200000,
+          "detail": "Premium setup with catering coordination and event host."
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Ananya R.",
+          "rating": 5,
+          "text": "Thoughtful team, lovely space and a smooth event from start to finish."
+        },
+        {
+          "name": "Rahul M.",
+          "rating": 4,
+          "text": "Great location and flexible packages. Our guests had a wonderful time."
+        }
+      ],
+      "latitude": 17.385,
+      "longitude": 78.4867
+    },
+    {
+      "id": "cityline-expo-arena",
+      "slug": "cityline-expo-arena",
+      "name": "Cityline Expo Arena",
+      "city": "Hyderabad",
+      "area": "Madhapur",
+      "address": "Madhapur, Hyderabad, Telangana",
+      "categorySlugs": [
+        "corporate-business",
+        "social-other-events"
+      ],
+      "capacity": 2000,
+      "startingPrice": 190000,
+      "rating": 4.4,
+      "reviewCount": 61,
+      "popularity": 75,
+      "type": "indoor",
+      "ac": true,
+      "parking": true,
+      "catering": "both",
+      "decoration": false,
+      "image": "https://images.unsplash.com/photo-1505373877841-8d25f7d46678?auto=format&fit=crop&w=1400&q=85",
+      "gallery": [
+        "https://images.unsplash.com/photo-1505373877841-8d25f7d46678?auto=format&fit=crop&w=1400&q=85",
+        "https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?auto=format&fit=crop&w=1400&q=85",
+        "https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=1400&q=85"
+      ],
+      "description": "A flexible large-format exhibition and conference space with load-in access and production support.",
+      "amenities": [
+        "Exhibition floor",
+        "Freight access",
+        "High-speed Wi-Fi",
+        "AV support",
+        "Large parking area"
+      ],
+      "packages": [
+        {
+          "name": "Venue only",
+          "price": 190000,
+          "detail": "Venue access with standard seating and event support."
+        },
+        {
+          "name": "Classic celebration",
+          "price": 215000,
+          "detail": "Venue, welcome service and curated decor."
+        },
+        {
+          "name": "Signature experience",
+          "price": 255000,
+          "detail": "Premium setup with catering coordination and event host."
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Ananya R.",
+          "rating": 5,
+          "text": "Thoughtful team, lovely space and a smooth event from start to finish."
+        },
+        {
+          "name": "Rahul M.",
+          "rating": 4,
+          "text": "Great location and flexible packages. Our guests had a wonderful time."
+        }
+      ],
+      "latitude": 17.385,
+      "longitude": 78.4867
+    },
+    {
+      "id": "orchard-house-estate",
+      "slug": "orchard-house-estate",
+      "name": "Orchard House Estate",
+      "city": "Hyderabad",
+      "area": "Moinabad",
+      "address": "Moinabad, Hyderabad, Telangana",
+      "categorySlugs": [
+        "couple-functions",
+        "social-other-events",
+        "outdoor-events"
+      ],
+      "capacity": 500,
+      "startingPrice": 98000,
+      "rating": 4.9,
+      "reviewCount": 103,
+      "popularity": 87,
+      "type": "outdoor",
+      "ac": false,
+      "parking": true,
+      "catering": "outside",
+      "decoration": true,
+      "image": "https://images.unsplash.com/photo-1478146896981-b80fe463b330?auto=format&fit=crop&w=1400&q=85",
+      "gallery": [
+        "https://images.unsplash.com/photo-1478146896981-b80fe463b330?auto=format&fit=crop&w=1400&q=85",
+        "https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?auto=format&fit=crop&w=1400&q=85",
+        "https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=1400&q=85"
+      ],
+      "description": "A private garden estate framed by mature trees, perfect for relaxed outdoor gatherings.",
+      "amenities": [
+        "Private estate",
+        "Garden pavilion",
+        "Power backup",
+        "Parking",
+        "Outside catering welcome"
+      ],
+      "packages": [
+        {
+          "name": "Venue only",
+          "price": 98000,
+          "detail": "Venue access with standard seating and event support."
+        },
+        {
+          "name": "Classic celebration",
+          "price": 123000,
+          "detail": "Venue, welcome service and curated decor."
+        },
+        {
+          "name": "Signature experience",
+          "price": 163000,
+          "detail": "Premium setup with catering coordination and event host."
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Ananya R.",
+          "rating": 5,
+          "text": "Thoughtful team, lovely space and a smooth event from start to finish."
+        },
+        {
+          "name": "Rahul M.",
+          "rating": 4,
+          "text": "Great location and flexible packages. Our guests had a wonderful time."
+        }
+      ],
+      "latitude": 17.385,
+      "longitude": 78.4867
+    },
+    {
+      "id": "lakeview-banquet",
+      "slug": "lakeview-banquet",
+      "name": "Lakeview Banquet & Gardens",
+      "city": "Hyderabad",
+      "area": "Kondapur",
+      "address": "Kondapur, Hyderabad, Telangana",
+      "categorySlugs": [
+        "corporate-business",
+        "individual-functions",
+        "couple-functions",
+        "social-other-events"
+      ],
+      "capacity": 700,
+      "startingPrice": 92000,
+      "rating": 4.7,
+      "reviewCount": 110,
+      "popularity": 88,
+      "type": "indoor",
+      "ac": true,
+      "parking": true,
+      "catering": "in-house",
+      "decoration": true,
+      "image": "https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?auto=format&fit=crop&w=1400&q=85",
+      "gallery": [
+        "https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?auto=format&fit=crop&w=1400&q=85",
+        "https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?auto=format&fit=crop&w=1400&q=85",
+        "https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=1400&q=85"
+      ],
+      "description": "A contemporary banquet venue with a garden courtyard and customizable event packages.",
+      "amenities": [
+        "Air-conditioned hall",
+        "Garden courtyard",
+        "In-house catering",
+        "Parking",
+        "Conference AV"
+      ],
+      "packages": [
+        {
+          "name": "Venue only",
+          "price": 92000,
+          "detail": "Venue access with standard seating and event support."
+        },
+        {
+          "name": "Classic celebration",
+          "price": 117000,
+          "detail": "Venue, welcome service and curated decor."
+        },
+        {
+          "name": "Signature experience",
+          "price": 157000,
+          "detail": "Premium setup with catering coordination and event host."
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Ananya R.",
+          "rating": 5,
+          "text": "Thoughtful team, lovely space and a smooth event from start to finish."
+        },
+        {
+          "name": "Rahul M.",
+          "rating": 4,
+          "text": "Great location and flexible packages. Our guests had a wonderful time."
+        }
+      ],
+      "latitude": 17.385,
+      "longitude": 78.4867
+    },
+    {
+      "id": "meadowlight-garden",
+      "slug": "meadowlight-garden",
+      "name": "Meadowlight Garden Venue",
+      "city": "Hyderabad",
+      "area": "Kompally",
+      "address": "Kompally, Hyderabad, Telangana",
+      "categorySlugs": [
+        "individual-functions",
+        "couple-functions",
+        "outdoor-events"
+      ],
+      "capacity": 650,
+      "startingPrice": 105000,
+      "rating": 4.8,
+      "reviewCount": 91,
+      "popularity": 85,
+      "type": "outdoor",
+      "ac": false,
+      "parking": true,
+      "catering": "both",
+      "decoration": true,
+      "image": "https://images.unsplash.com/photo-1469371670807-013ccf25f16a?auto=format&fit=crop&w=1400&q=85",
+      "gallery": [
+        "https://images.unsplash.com/photo-1469371670807-013ccf25f16a?auto=format&fit=crop&w=1400&q=85",
+        "https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?auto=format&fit=crop&w=1400&q=85",
+        "https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=1400&q=85"
+      ],
+      "description": "An open-air garden venue with a covered pavilion and plenty of room for custom event styling.",
+      "amenities": [
+        "Open garden",
+        "Covered pavilion",
+        "Outdoor stage",
+        "Parking",
+        "Flexible catering"
+      ],
+      "packages": [
+        {
+          "name": "Venue only",
+          "price": 105000,
+          "detail": "Venue access with standard seating and event support."
+        },
+        {
+          "name": "Classic celebration",
+          "price": 130000,
+          "detail": "Venue, welcome service and curated decor."
+        },
+        {
+          "name": "Signature experience",
+          "price": 170000,
+          "detail": "Premium setup with catering coordination and event host."
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Ananya R.",
+          "rating": 5,
+          "text": "Thoughtful team, lovely space and a smooth event from start to finish."
+        },
+        {
+          "name": "Rahul M.",
+          "rating": 4,
+          "text": "Great location and flexible packages. Our guests had a wonderful time."
+        }
+      ],
+      "latitude": 17.385,
+      "longitude": 78.4867
+    }
+  ],
+  "addOns": [
+    {
+      "id": "decor",
+      "name": "Floral decor",
+      "price": 18000,
+      "description": "A coordinated floral and welcome installation."
+    },
+    {
+      "id": "catering",
+      "name": "Catering service",
+      "price": 45000,
+      "description": "Menu planning and service for your guests."
+    },
+    {
+      "id": "photography",
+      "name": "Photography",
+      "price": 22000,
+      "description": "Event coverage by a professional photographer."
+    },
+    {
+      "id": "dj",
+      "name": "DJ and sound",
+      "price": 12000,
+      "description": "DJ, sound system and dance-floor lighting."
+    }
+  ],
+  "cities": [
+    "Hyderabad",
+    "Bengaluru",
+    "Mumbai",
+    "Delhi-NCR",
+    "Chennai",
+    "Pune",
+    "Goa"
+  ],
+  "timeSlots": [
+    "Morning · 8:00 AM – 1:00 PM",
+    "Afternoon · 2:00 PM – 6:00 PM",
+    "Evening · 7:00 PM – 11:00 PM",
+    "Full day · 8:00 AM – 11:00 PM"
+  ]
+}
